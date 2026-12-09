@@ -1,12 +1,12 @@
 {
   "benchmark_suite_version": "0.1.5",
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "clawbio_commit": "bda83356",
   "mode": "smoke",
-  "wall_clock_seconds": 64.8,
+  "wall_clock_seconds": 54.3,
   "environment": {
     "python": "3.12.16",
-    "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43"
+    "platform": "Linux-7.0.0-1018-aws-x86_64-with-glibc2.43"
   },
   "harnesses": {
     "bio-orchestrator": {
