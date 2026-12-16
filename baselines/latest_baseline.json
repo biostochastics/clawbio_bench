@@ -1,9 +1,9 @@
 {
   "benchmark_suite_version": "0.1.5",
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "clawbio_commit": "11e439c9",
   "mode": "smoke",
-  "wall_clock_seconds": 60.0,
+  "wall_clock_seconds": 60.7,
   "environment": {
     "python": "3.12.16",
     "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43"
